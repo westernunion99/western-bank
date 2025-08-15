@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>SecureAuth • Admin Login</title><link rel="stylesheet" href="./css/styles.css"></head><body>
+<header class="topbar"><div class="brand"><img src="assets/logo.svg" class="logo"><div><h1>SecureAuth Admin</h1><p class="muted">Admin login</p></div></div></header>
+<main class="container card">
+  <h2>Admin</h2>
+  <input id="admUser" placeholder="admin">
+  <input id="admPass" type="password" placeholder="password">
+  <div class="row"><button id="admLogin" class="btn-primary">Login</button><a href="index.html" class="btn-ghost">User site</a></div>
+  <p id="admMsg" class="muted-note"></p>
+</main>
+<footer class="footer">Frontend demo</footer>
+<script src="./js/utils.js"></script><script src="./js/admin.js"></script>
+<script>document.getElementById('admLogin').addEventListener('click', adminLogin);</script>
+</body></html>

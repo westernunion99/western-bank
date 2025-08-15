@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>SecureAuth • Admin Dashboard</title><link rel="stylesheet" href="./css/styles.css"></head><body>
+<header class="topbar"><div class="brand"><img src="assets/logo.svg" class="logo"><div><h1>SecureAuth Admin</h1><p class="muted">Dashboard</p></div></div></header>
+<main class="container">
+  <section class="card"><h2>Pending Attempts</h2><div class="tableWrap"><table id="adminTable"><thead><tr><th>User</th><th>Status</th><th>When</th><th>Actions</th></tr></thead><tbody></tbody></table></div>
+    <div style="height:12px"></div>
+    <div class="row"><button id="exportLogs" class="btn-ghost">Export logs CSV</button><button id="backToUser" class="btn-ghost">User site</button></div>
+  </section>
+  <aside class="card"><h4>Users</h4><ul id="userList"></ul><div style="height:8px"></div><button id="seedDemo" class="btn-primary">Seed demo user</button></aside>
+</main>
+<footer class="footer">Frontend demo</footer>
+<script src="./js/utils.js"></script><script src="./js/admin.js"></script>
+</body></html>

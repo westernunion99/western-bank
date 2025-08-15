@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>SecureAuth • Login</title><link rel="stylesheet" href="./css/styles.css"></head><body>
+<header class="topbar"><div class="brand"><img src="assets/logo.svg" class="logo"><div><h1>SecureAuth</h1><p class="muted">User Login</p></div></div></header>
+<main class="container card">
+  <h2>Login</h2>
+  <input id="loginUser" placeholder="username">
+  <input id="loginPass" type="password" placeholder="password">
+  <div class="row"><button id="btnLogin" class="btn-primary">Login</button><button id="goRegister" class="btn-ghost">Register</button></div>
+  <p id="loginMsg" class="muted-note"></p>
+  <p class="small muted">Admin? <a href="admin-login.html">Admin login</a></p>
+</main>
+<footer class="footer">Frontend-only demo</footer>
+<script src="./js/utils.js"></script>
+<script src="./js/auth.js"></script>
+<script>document.getElementById('goRegister').addEventListener('click', ()=>location.href='register.html'); document.getElementById('btnLogin').addEventListener('click', loginUser);</script>
+</body></html>
